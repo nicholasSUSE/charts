@@ -20,5 +20,6 @@ name: rancher-eks-operator
 sources:
 - https://github.com/rancher/eks-operator
 urls:
+- assets/rancher-eks-operator/rancher-eks-operator-108.1.0+up1.13.1.tgz
 - oci://stgregistry.suse.com/rancher/catalog/rancher-eks-operator:108.1.0_up1.13.1@sha256:1ec1163f29202f0221dcb67f3b3673d839b62863c1f49c49db09eede2c284a17
 version: 108.1.0+up1.13.1
