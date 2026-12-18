@@ -20,5 +20,6 @@ name: rancher-gke-operator
 sources:
 - https://github.com/rancher/gke-operator
 urls:
+- assets/rancher-gke-operator/rancher-gke-operator-108.5.0+up1.13.5.tgz
 - oci://registry.suse.com/rancher/catalog/rancher-gke-operator:108.5.0_up1.13.5@sha256:e17ebd7d74c7d4714ae592e7e0514890945d6b4d89c51715f597d3d8ce0f000e
 version: 108.5.0+up1.13.5

@@ -16,5 +16,6 @@ maintainers:
 name: neuvector-crd
 type: application
 urls:
+- assets/neuvector-crd/neuvector-crd-109.0.3+up2.10.3.tgz
 - oci://registry.suse.com/rancher/catalog/neuvector-crd:109.0.3_up2.10.3@sha256:03d5a136aa5d3e6e70c140f9303ad870d85b70764234a060c7b89ef5dd2b6c9a
 version: 109.0.3+up2.10.3

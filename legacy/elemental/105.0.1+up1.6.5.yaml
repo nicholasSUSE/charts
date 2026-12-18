@@ -20,5 +20,6 @@ digest: 51d482bdbc200dda5c8aabe5c509522f3a6f5378cd09bbb932946851eaa386b8
 icon: https://raw.githubusercontent.com/rancher/elemental/main/logo/icon-elemental.svg
 name: elemental
 urls:
+- assets/elemental/elemental-105.0.1+up1.6.5.tgz
 - oci://registry.suse.com/rancher/catalog/elemental:105.0.1_up1.6.5@sha256:7f476f0de64fa018df76f023ee838157ecea37126b577514aa7e44183c17ef05
 version: 105.0.1+up1.6.5

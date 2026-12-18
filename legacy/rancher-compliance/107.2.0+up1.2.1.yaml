@@ -22,5 +22,6 @@ keywords:
 - security
 name: rancher-compliance
 urls:
+- assets/rancher-compliance/rancher-compliance-107.2.0+up1.2.1.tgz
 - oci://registry.suse.com/rancher/catalog/rancher-compliance:107.2.0_up1.2.1@sha256:6e8356f8825f957ba81eb9726a38bdb0f4b2505cac069741b8999e8b49d23aa1
 version: 107.2.0+up1.2.1

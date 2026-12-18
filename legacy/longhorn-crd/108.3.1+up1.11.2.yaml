@@ -10,5 +10,6 @@ description: Installs the CRDs for longhorn.
 digest: 8a4da81568f60e2a402ea39f2bd8c8c5df986e6b86f93331110d6dfeef9011a9
 name: longhorn-crd
 urls:
+- assets/longhorn-crd/longhorn-crd-108.3.1+up1.11.2.tgz
 - oci://registry.suse.com/rancher/catalog/longhorn-crd:108.3.1_up1.11.2@sha256:640a5742871f7be8755c8b0bb9fe37fffda30f003b065b3bab18c74cd0a1f0e4
 version: 108.3.1+up1.11.2

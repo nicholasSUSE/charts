@@ -17,5 +17,6 @@ home: https://github.com/rancher/system-upgrade-controller
 kubeVersion: '>= 1.25.0-0'
 name: system-upgrade-controller
 urls:
+- assets/system-upgrade-controller/system-upgrade-controller-110.0.0.tgz
 - oci://registry.suse.com/rancher/catalog/system-upgrade-controller:110.0.0@sha256:62b92eb1f6d9b9a74c04f51222505bffeedc422750f28dfa03b3bd64198431da
 version: 110.0.0

@@ -10,5 +10,6 @@ digest: 2560e503273656eda08d973a3e288584d3e39845180342f62ed3bf1b522efdd7
 name: rancher-monitoring-crd
 type: application
 urls:
+- assets/rancher-monitoring-crd/rancher-monitoring-crd-106.1.8+up69.8.2-rancher.36.tgz
 - oci://registry.suse.com/rancher/catalog/rancher-monitoring-crd:106.1.8_up69.8.2-rancher.36@sha256:af8fc6add4e7bda5c11f288a76e2b474c6a92762342ec155073ed39183f70536
 version: 106.1.8+up69.8.2-rancher.36

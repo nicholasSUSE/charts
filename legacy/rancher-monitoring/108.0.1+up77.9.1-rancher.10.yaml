@@ -158,5 +158,6 @@ sources:
 - https://github.com/prometheus-operator/kube-prometheus
 type: application
 urls:
+- assets/rancher-monitoring/rancher-monitoring-108.0.1+up77.9.1-rancher.10.tgz
 - oci://registry.suse.com/rancher/catalog/rancher-monitoring:108.0.1_up77.9.1-rancher.10@sha256:9dccb5408179b6c6ee5090de9a4d3438bd6dbc1487a055c0dee863f78d342ac7
 version: 108.0.1+up77.9.1-rancher.10

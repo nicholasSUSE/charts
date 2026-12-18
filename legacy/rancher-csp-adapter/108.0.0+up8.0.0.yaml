@@ -17,5 +17,6 @@ description: Cloud Service Provider Marketplace Adapter for Rancher. Monitors Ra
 digest: 6d7838cdb3febe483ee9e6138425cdb4811dfefcf080c58f661fe0f1dfd31d02
 name: rancher-csp-adapter
 urls:
+- assets/rancher-csp-adapter/rancher-csp-adapter-108.0.0+up8.0.0.tgz
 - oci://registry.suse.com/rancher/catalog/rancher-csp-adapter:108.0.0_up8.0.0@sha256:342c5c625fdbb2289b7d3c1f097c37988922e23dc8d33b4fa56f74f30623823a
 version: 108.0.0+up8.0.0

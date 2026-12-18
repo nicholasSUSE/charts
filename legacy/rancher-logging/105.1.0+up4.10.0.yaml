@@ -30,5 +30,6 @@ sources:
 - https://github.com/kube-logging/helm-charts/tree/main/charts/logging-operator
 type: application
 urls:
+- assets/rancher-logging/rancher-logging-105.1.0+up4.10.0.tgz
 - oci://registry.suse.com/rancher/catalog/rancher-logging:105.1.0_up4.10.0@sha256:298532d051794737950ba7a896b9ed926f3645c3942fdee0af010f0a70790389
 version: 105.1.0+up4.10.0

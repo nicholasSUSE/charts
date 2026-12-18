@@ -30,5 +30,6 @@ maintainers:
 - name: Rancher ORBS Team
 name: rancher-backup
 urls:
+- assets/rancher-backup/rancher-backup-108.0.8+up9.0.8.tgz
 - oci://registry.suse.com/rancher/catalog/rancher-backup:108.0.8_up9.0.8@sha256:ecf308e7387f2e8bd1c5f185fe3a2e0fb01044131b25c424af016f55fe7b1497
 version: 108.0.8+up9.0.8

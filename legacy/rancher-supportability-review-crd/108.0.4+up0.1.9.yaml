@@ -10,5 +10,6 @@ digest: e8049e8b37f3b075bd8b3cc42eabccf749fa51d9d0b2cac3cb5a4ff7b230a5ac
 name: rancher-supportability-review-crd
 type: application
 urls:
+- assets/rancher-supportability-review-crd/rancher-supportability-review-crd-108.0.4+up0.1.9.tgz
 - oci://registry.suse.com/rancher/catalog/rancher-supportability-review-crd:108.0.4_up0.1.9@sha256:498a27069606f2e821f984940230ecae40f848b89d0dc85415d0dc6ba26d84af
 version: 108.0.4+up0.1.9
