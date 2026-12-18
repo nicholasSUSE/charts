@@ -16,5 +16,6 @@ digest: 8c28e78fba4f75aaf796bd699c94a7d851723c7d91bf5a03de3b099ed0a6289f
 name: remotedialer-proxy
 type: application
 urls:
+- assets/remotedialer-proxy/remotedialer-proxy-108.0.2+up0.6.2.tgz
 - oci://stgregistry.suse.com/rancher/catalog/remotedialer-proxy:108.0.2_up0.6.2@sha256:592c52bb571adb47aa570c36893d19c4642f62fb5a6c0e7900ffb667b68a63f6
 version: 108.0.2+up0.6.2
