@@ -12,5 +12,6 @@ description: AKS Operator CustomResourceDefinitions
 digest: 81877fbdc83e655142f0f528a1e9ab74fb170cd94b5931a42e62f10d98fe864c
 name: rancher-aks-operator-crd
 urls:
+- assets/rancher-aks-operator-crd/rancher-aks-operator-crd-108.5.0+up1.13.5.tgz
 - oci://stgregistry.suse.com/rancher/catalog/rancher-aks-operator-crd:108.5.0_up1.13.5@sha256:e71f8bbc63e9421b2d9888ad99ad0e180f521d4e81d01f2b9f1110e164df577d
 version: 108.5.0+up1.13.5

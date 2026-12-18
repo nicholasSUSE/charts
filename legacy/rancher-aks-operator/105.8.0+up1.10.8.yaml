@@ -20,5 +20,6 @@ name: rancher-aks-operator
 sources:
 - https://github.com/rancher/aks-operator
 urls:
+- assets/rancher-aks-operator/rancher-aks-operator-105.8.0+up1.10.8.tgz
 - oci://stgregistry.suse.com/rancher/catalog/rancher-aks-operator:105.8.0_up1.10.8@sha256:2b73ee126980fc6c4a678a48e322a1cb0eab588947d482cd203fa8dd4d2e12d1
 version: 105.8.0+up1.10.8
