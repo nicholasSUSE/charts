@@ -22,5 +22,6 @@ keywords:
 - security
 name: rancher-cis-benchmark
 urls:
+- assets/rancher-cis-benchmark/rancher-cis-benchmark-106.1.0+up8.2.0.tgz
 - oci://stgregistry.suse.com/rancher/catalog/rancher-cis-benchmark:106.1.0_up8.2.0@sha256:ec87f8a2e906ca5ab0ab647a494d2b1c964c366c0f8e1ff8cf86a542e6c9ab36
 version: 106.1.0+up8.2.0
