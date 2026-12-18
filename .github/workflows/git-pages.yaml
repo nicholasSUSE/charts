@@ -32,14 +32,17 @@ jobs:
         run: sleep 600 # GitHub Pages takes some minutes to build and publish
 
       - name: Check charts.rancher.io index.yaml
+        env:
+          # A fork sets the variable PAGES_URL to its own site.
+          PAGES_URL: ${{ vars.PAGES_URL || 'https://charts.rancher.io' }}
         run: |
-          curl -fsS --retry 5 --retry-delay 10 https://charts.rancher.io/index.yaml -o "$RUNNER_TEMP/live-index.yaml"
+          curl -fsS --retry 5 --retry-delay 10 "$PAGES_URL/index.yaml" -o "$RUNNER_TEMP/live-index.yaml"
           if ! cmp -s index.yaml "$RUNNER_TEMP/live-index.yaml"; then
-            echo "::error::charts.rancher.io/index.yaml is not the index.yaml of the production branch"
+            echo "::error::$PAGES_URL/index.yaml is not the index.yaml of the production branch"
             diff <(head -c 4000 index.yaml) <(head -c 4000 "$RUNNER_TEMP/live-index.yaml") | head -20 || true
             exit 1
           fi
-          echo "charts.rancher.io/index.yaml is the index.yaml of the production branch"
+          echo "$PAGES_URL/index.yaml is the index.yaml of the production branch"
 
       - name: Notify Slack on Failure
         if: failure()
