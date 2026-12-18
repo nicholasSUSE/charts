@@ -10,5 +10,6 @@ digest: 96f4c2ab15a7e84fab5daed8f23e93ce7fbb5cad90db600af328d888bee07eb4
 name: rancher-logging-crd
 type: application
 urls:
+- assets/rancher-logging-crd/rancher-logging-crd-105.0.0+up4.8.0.tgz
 - oci://stgregistry.suse.com/rancher/catalog/rancher-logging-crd:105.0.0_up4.8.0@sha256:22198f9775fa5ebdf579f5354134929d7cc0e3c3795b438eb5c29484eb958d47
 version: 105.0.0+up4.8.0
