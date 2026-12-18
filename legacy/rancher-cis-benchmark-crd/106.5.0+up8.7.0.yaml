@@ -10,5 +10,6 @@ digest: 02fc2c75e6618776c69ed909dfd56a328c47c5c170965582416851763bee13aa
 name: rancher-cis-benchmark-crd
 type: application
 urls:
+- assets/rancher-cis-benchmark-crd/rancher-cis-benchmark-crd-106.5.0+up8.7.0.tgz
 - oci://registry.suse.com/rancher/catalog/rancher-cis-benchmark-crd:106.5.0_up8.7.0@sha256:e421eace5a50aec21f7ca8c9ba7023733c19a56a03abba77e0f1018dde10835d
 version: 106.5.0+up8.7.0

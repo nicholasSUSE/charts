@@ -23,5 +23,6 @@ digest: 2ce75777d7f990effb3a76c16ab79a7583faed5b5a140fe7bea7b43f8ad53c72
 icon: https://charts.rancher.io/assets/logos/fleet.svg
 name: fleet
 urls:
+- assets/fleet/fleet-110.0.5+up0.16.5.tgz
 - oci://registry.suse.com/rancher/catalog/fleet:110.0.5_up0.16.5@sha256:0e992de0f9746b37a06175ab04159103266ff1780ba6ed0a21a8cf727c485239
 version: 110.0.5+up0.16.5

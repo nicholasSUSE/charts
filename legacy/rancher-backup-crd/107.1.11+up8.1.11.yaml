@@ -11,5 +11,6 @@ digest: f2c2db2ec16983bc6b9454b6ddfd41d17be35a80f64f5730f8f756e2d18e43cf
 name: rancher-backup-crd
 type: application
 urls:
+- assets/rancher-backup-crd/rancher-backup-crd-107.1.11+up8.1.11.tgz
 - oci://registry.suse.com/rancher/catalog/rancher-backup-crd:107.1.11_up8.1.11@sha256:ccd85e0f1f237e0ff1308d2b99f3f3512e0fef2701d71874b8c197a3ebb68c02
 version: 107.1.11+up8.1.11

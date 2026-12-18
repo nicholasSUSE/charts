@@ -25,5 +25,6 @@ keywords:
 name: rancher-turtles
 type: application
 urls:
+- assets/rancher-turtles/rancher-turtles-110.0.1+up0.27.1.tgz
 - oci://registry.suse.com/rancher/catalog/rancher-turtles:110.0.1_up0.27.1@sha256:d654c2b1666d5a422b350f4db1f2a1e8e4359da23e8b2dbd7728275b7c6af838
 version: 110.0.1+up0.27.1

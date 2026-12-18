@@ -29,5 +29,6 @@ keywords:
 kubeVersion: '>=1.28.0-0'
 name: rancher-alerting-drivers
 urls:
+- assets/rancher-alerting-drivers/rancher-alerting-drivers-106.0.0.tgz
 - oci://registry.suse.com/rancher/catalog/rancher-alerting-drivers:106.0.0@sha256:a2a13b0685ae9902fff003ad5e192af3df0fbd5968b4fd031f9b7650aa723385
 version: 106.0.0

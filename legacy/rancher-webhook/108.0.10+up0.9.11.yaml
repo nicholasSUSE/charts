@@ -15,5 +15,6 @@ description: ValidatingAdmissionWebhook for Rancher types
 digest: 08de557bfcdd2e9ead963bf5277bf46f52c718c03f7aefeecf1fe23616b280cd
 name: rancher-webhook
 urls:
+- assets/rancher-webhook/rancher-webhook-108.0.10+up0.9.11.tgz
 - oci://registry.suse.com/rancher/catalog/rancher-webhook:108.0.10_up0.9.11@sha256:f54f949c3c15283c4ad8d404cccf3bcb823b2c95381daec624c222d22720381a
 version: 108.0.10+up0.9.11

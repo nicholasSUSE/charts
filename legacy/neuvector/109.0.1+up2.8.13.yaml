@@ -27,5 +27,6 @@ name: neuvector
 sources:
 - https://github.com/neuvector/neuvector
 urls:
+- assets/neuvector/neuvector-109.0.1+up2.8.13.tgz
 - oci://registry.suse.com/rancher/catalog/neuvector:109.0.1_up2.8.13@sha256:0866ed76f2d28ff7ad5434a100042e623cdbda816ae9b8606c0ca0644522c952
 version: 109.0.1+up2.8.13

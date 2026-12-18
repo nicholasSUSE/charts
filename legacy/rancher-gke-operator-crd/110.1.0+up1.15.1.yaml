@@ -12,5 +12,6 @@ description: GKE Operator CustomResourceDefinitions
 digest: f6416bcb8091385d171dc91b1780b30db5975e1cdb34095a20361e87fc3999e1
 name: rancher-gke-operator-crd
 urls:
+- assets/rancher-gke-operator-crd/rancher-gke-operator-crd-110.1.0+up1.15.1.tgz
 - oci://registry.suse.com/rancher/catalog/rancher-gke-operator-crd:110.1.0_up1.15.1@sha256:468f580fb9e8ec75f0b87622869de2d1d9fffcd7ac6150dd91df2a700cb603d2
 version: 110.1.0+up1.15.1

@@ -10,5 +10,6 @@ digest: b67139b94bb861266a7340e478a8add3b649ccf41416a1b8c62f5068e83f011d
 name: rancher-compliance-crd
 type: application
 urls:
+- assets/rancher-compliance-crd/rancher-compliance-crd-109.9.0+up1.4.11.tgz
 - oci://registry.suse.com/rancher/catalog/rancher-compliance-crd:109.9.0_up1.4.11@sha256:4606b164ac87bff8a336b9b7159c0e426245093d42337e5c51876ae49b2286d8
 version: 109.9.0+up1.4.11

@@ -26,5 +26,6 @@ keywords:
 kubeVersion: '>= 1.30.0-0'
 name: rancher-backup
 urls:
+- assets/rancher-backup/rancher-backup-106.0.6+up7.0.5.tgz
 - oci://registry.suse.com/rancher/catalog/rancher-backup:106.0.6_up7.0.5@sha256:f777c789d19856b6dbaf525b2690a6cd0de2c6cdb24f3c169edaa963017bad38
 version: 106.0.6+up7.0.5

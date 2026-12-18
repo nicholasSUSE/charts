@@ -15,5 +15,6 @@ digest: 716278502639ef9c5c1bf955d1c14a82b4f61798bc6675841843623b537fc73f
 icon: https://charts.rancher.io/assets/logos/fleet.svg
 name: fleet-agent
 urls:
+- assets/fleet-agent/fleet-agent-107.0.9+up0.13.9.tgz
 - oci://registry.suse.com/rancher/catalog/fleet-agent:107.0.9_up0.13.9@sha256:1576f30ec7c9e535b254eaf0c6e45c730944be542043073430e519521c143653
 version: 107.0.9+up0.13.9
