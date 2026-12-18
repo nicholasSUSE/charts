@@ -36,5 +36,6 @@ sources:
 - https://github.com/rancher/ob-team-charts
 type: application
 urls:
+- assets/rancher-monitoring-dashboards/rancher-monitoring-dashboards-110.0.0+up0.1.2.tgz
 - oci://stgregistry.suse.com/rancher/catalog/rancher-monitoring-dashboards:110.0.0_up0.1.2@sha256:0eb9f26f9ada93ef6409f19ce91379cba5f0688b890322e419530cfd611e3d4b
 version: 110.0.0+up0.1.2
