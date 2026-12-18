@@ -28,5 +28,6 @@ maintainers:
 name: harvester-cloud-provider
 type: application
 urls:
+- assets/harvester-cloud-provider/harvester-cloud-provider-109.0.4+up0.2.17.tgz
 - oci://stgregistry.suse.com/rancher/catalog/harvester-cloud-provider:109.0.4_up0.2.17@sha256:01e391153fc1fa9c7b5cd5b69da477da12925c19f3037baa690c1628d474d2e1
 version: 109.0.4+up0.2.17
