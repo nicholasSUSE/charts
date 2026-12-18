@@ -35,5 +35,6 @@ keywords:
 - infrastructure
 name: rancher-istio
 urls:
+- assets/rancher-istio/rancher-istio-107.2.0+up1.26.2.tgz
 - oci://stgregistry.suse.com/rancher/catalog/rancher-istio:107.2.0_up1.26.2@sha256:cdd52ad0b8f7d536f8e78d69ca2a464f2c9e84736b16f3e47983cf488fa77bab
 version: 107.2.0+up1.26.2
