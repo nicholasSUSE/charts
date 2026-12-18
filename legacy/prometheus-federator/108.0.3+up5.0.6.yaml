@@ -28,5 +28,6 @@ maintainers:
   name: Julia
 name: prometheus-federator
 urls:
+- assets/prometheus-federator/prometheus-federator-108.0.3+up5.0.6.tgz
 - oci://stgregistry.suse.com/rancher/catalog/prometheus-federator:108.0.3_up5.0.6@sha256:4f455b8055d747d991538002f0836323d5ae7701db1da322db7b17a25be5c761
 version: 108.0.3+up5.0.6
