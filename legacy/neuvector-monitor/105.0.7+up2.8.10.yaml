@@ -27,5 +27,6 @@ name: neuvector-monitor
 sources:
 - https://github.com/neuvector/neuvector
 urls:
+- assets/neuvector-monitor/neuvector-monitor-105.0.7+up2.8.10.tgz
 - oci://stgregistry.suse.com/rancher/catalog/neuvector-monitor:105.0.7_up2.8.10@sha256:02379f9a48b7babd653d92fd045221b2d151dc61fbc377d919dd1d301448de56
 version: 105.0.7+up2.8.10
