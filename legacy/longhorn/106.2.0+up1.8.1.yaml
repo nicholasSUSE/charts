@@ -39,5 +39,6 @@ sources:
 - https://github.com/longhorn/longhorn-tests
 - https://github.com/longhorn/backing-image-manager
 urls:
+- assets/longhorn/longhorn-106.2.0+up1.8.1.tgz
 - oci://stgregistry.suse.com/rancher/catalog/longhorn:106.2.0_up1.8.1@sha256:24353f20d2edea29318732c95c175f53c99412ef166ead0d04c60e926b34bfe3
 version: 106.2.0+up1.8.1
