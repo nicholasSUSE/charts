@@ -11,5 +11,6 @@ digest: a0ffe5b412318e1ef79d99dfec385107bd85215bb6661b0dc9cbb7f8b1a6db55
 name: elemental-crd
 type: application
 urls:
+- assets/elemental-crd/elemental-crd-106.1.1+up1.7.4.tgz
 - oci://stgregistry.suse.com/rancher/catalog/elemental-crd:106.1.1_up1.7.4@sha256:390dbc8d8bc5e6733194ba7b6e38e43bb90421d8daf1d13e2b2b6d4ab4128e42
 version: 106.1.1+up1.7.4
