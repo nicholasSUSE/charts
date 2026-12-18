@@ -20,5 +20,6 @@ digest: 435b08082e24ce0f7c9f5be22938aed87924e18e684ddbc5542bcdc3ee421ca0
 icon: https://raw.githubusercontent.com/rancher/prometheus-federator/main/assets/logos/prometheus-federator.svg
 name: prometheus-federator
 urls:
+- assets/prometheus-federator/prometheus-federator-105.0.0+up0.4.3.tgz
 - oci://stgregistry.suse.com/rancher/catalog/prometheus-federator:105.0.0_up0.4.3@sha256:2e5d5316a9243ede4125537536d75807a3b16f23c732eed63efaf7a784a655d4
 version: 105.0.0+up0.4.3

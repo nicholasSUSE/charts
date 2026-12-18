@@ -22,5 +22,6 @@ keywords:
 - support
 name: rancher-supportability-review
 urls:
+- assets/rancher-supportability-review/rancher-supportability-review-109.0.2+up0.1.8.tgz
 - oci://stgregistry.suse.com/rancher/catalog/rancher-supportability-review:109.0.2_up0.1.8@sha256:1b31008d8cb407afa7ee705652ccf06e1f97b6572e2dba5cccbc91dbb791f43f
 version: 109.0.2+up0.1.8

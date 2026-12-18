@@ -13,5 +13,6 @@ digest: a4203b1d9d7f043756a07f04cbd26de0ebadf33c869205e6a9f82526c9711502
 icon: https://charts.rancher.io/assets/logos/fleet.svg
 name: fleet-crd
 urls:
+- assets/fleet-crd/fleet-crd-106.1.8+up0.12.10.tgz
 - oci://stgregistry.suse.com/rancher/catalog/fleet-crd:106.1.8_up0.12.10@sha256:08f5b621e535688dfa19e290d979a54cd528bece3f26223f2f2c0891369d7082
 version: 106.1.8+up0.12.10

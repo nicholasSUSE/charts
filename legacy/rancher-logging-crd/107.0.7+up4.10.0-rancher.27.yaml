@@ -10,5 +10,6 @@ digest: 0ea11d1c6c601a8b888c70337b842cf219c504afc556d38c9808ad27989f461b
 name: rancher-logging-crd
 type: application
 urls:
+- assets/rancher-logging-crd/rancher-logging-crd-107.0.7+up4.10.0-rancher.27.tgz
 - oci://stgregistry.suse.com/rancher/catalog/rancher-logging-crd:107.0.7_up4.10.0-rancher.27@sha256:35339ec2d8050351a66c8be5d2dfaa94c52078be7f75e2ad0095dfb368482361
 version: 107.0.7+up4.10.0-rancher.27

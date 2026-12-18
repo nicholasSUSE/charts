@@ -20,5 +20,6 @@ digest: f2559fde4c16b0bbe754fab28c2e41cc654ab9401244786445b3adf63a2ebcb4
 icon: file://assets/logos/elemental.svg
 name: elemental
 urls:
+- assets/elemental/elemental-106.0.0+up1.6.5.tgz
 - oci://stgregistry.suse.com/rancher/catalog/elemental:106.0.0_up1.6.5@sha256:987dd6eff96ad9cc1658c5943b81c5564bfbc3a4f4a9afb15f28e6dac6600317
 version: 106.0.0+up1.6.5

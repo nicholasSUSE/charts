@@ -23,5 +23,6 @@ maintainers:
 name: harvester-csi-driver
 type: application
 urls:
+- assets/harvester-csi-driver/harvester-csi-driver-108.0.6+up0.1.31.tgz
 - oci://stgregistry.suse.com/rancher/catalog/harvester-csi-driver:108.0.6_up0.1.31@sha256:512d2fec8367b36047684b77de67ea3aa5efca9d985c03f062352bdf09129b6f
 version: 108.0.6+up0.1.31

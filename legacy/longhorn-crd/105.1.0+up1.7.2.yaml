@@ -11,5 +11,6 @@ digest: 0275645c08304471e41702164f4d08eb7484e4a5fb794fe78a43f0f750e83bc2
 name: longhorn-crd
 type: application
 urls:
+- assets/longhorn-crd/longhorn-crd-105.1.0+up1.7.2.tgz
 - oci://stgregistry.suse.com/rancher/catalog/longhorn-crd:105.1.0_up1.7.2@sha256:bb718fb83932626159475435e36fd37caf7bc2eb134b03f6dfaa899dfece5806
 version: 105.1.0+up1.7.2

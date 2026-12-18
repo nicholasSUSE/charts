@@ -20,5 +20,6 @@ maintainers:
 name: harvester-rbac
 type: application
 urls:
+- assets/harvester-rbac/harvester-rbac-109.0.0+up0.1.1.tgz
 - oci://stgregistry.suse.com/rancher/catalog/harvester-rbac:109.0.0_up0.1.1@sha256:90cfeb4bb983a721bdb420050d70d27112cc95f5e9172b249cfc07dc90eb0aff
 version: 109.0.0+up0.1.1

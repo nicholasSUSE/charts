@@ -12,5 +12,6 @@ description: EKS Operator CustomResourceDefinitions
 digest: ff7624b5bb5ecdcadf7bb68fb446733a444a40d113c94e09867c2d4aa7a8f3b2
 name: rancher-eks-operator-crd
 urls:
+- assets/rancher-eks-operator-crd/rancher-eks-operator-crd-108.7.0+up1.13.7.tgz
 - oci://stgregistry.suse.com/rancher/catalog/rancher-eks-operator-crd:108.7.0_up1.13.7@sha256:ea73f6cafa11acdcc33b8089c2cef772a55f776311cbd7cf1b63bfe4826fd7a5
 version: 108.7.0+up1.13.7
