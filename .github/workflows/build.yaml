@@ -15,7 +15,7 @@ on:
 jobs:
   build:
     name: Validate
-    runs-on: org-${{ github.repository_owner_id }}-amd64-k8s
+    runs-on: ubuntu-latest
     container: ghcr.io/rancher/ci-image/charts:20260618-20
     permissions:
       contents: read
@@ -150,6 +150,12 @@ jobs:
       # ====================================================================
       # VALIDATION
       # ====================================================================
+      # TEST ONLY: the origin of this fork is not rancher/charts, and charts-build-scripts looks for a remote that is.
+      - name: Add the rancher/charts remote
+        run: |
+          git config --global --add safe.directory "$GITHUB_WORKSPACE"
+          git remote add upstream https://github.com/rancher/charts.git
+
       - name: Image Verify
         if: startsWith(github.base_ref, 'dev-v')
         uses: rancher/charts/.github/actions/image-verify@automation-core
