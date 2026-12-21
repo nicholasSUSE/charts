@@ -248,6 +248,12 @@ jobs:
       # ====================================================================
       # VALIDATION
       # ====================================================================
+      # TEST ONLY: the origin of this fork is not rancher/charts, and charts-build-scripts looks for a remote that is.
+      - name: Add the rancher/charts remote
+        run: |
+          git config --global --add safe.directory "$GITHUB_WORKSPACE"
+          git remote add upstream https://github.com/rancher/charts.git
+
       - name: Build Validation
         timeout-minutes: 30
         uses: rancher/charts/.github/actions/build@automation-core
