@@ -56,7 +56,7 @@ jobs:
 
       - name: Image Verify
         timeout-minutes: 15
-        uses: rancher/charts/.github/actions/image-verify@speed-up-image-verify-cve-check
+        uses: rancher/charts/.github/actions/image-verify@96bec40ecea8da8b55f161e371e498ff3a6e36d8
         with:
           pr_number: ${{ github.event.pull_request.number }}
           docker_username: ${{ env.DOCKER_USERNAME }}
@@ -103,7 +103,7 @@ jobs:
 
       - name: CVE Check
         timeout-minutes: 15
-        uses: rancher/charts/.github/actions/cve-check@speed-up-image-verify-cve-check
+        uses: rancher/charts/.github/actions/cve-check@96bec40ecea8da8b55f161e371e498ff3a6e36d8
         with:
           pr_number: ${{ github.event.pull_request.number }}
           docker_username: ${{ env.DOCKER_USERNAME }}
